@@ -1,7 +1,6 @@
-# NUMBERS:
+## Numbers
 
-Note that for Integers i32 is default, but for floats f64 is default because it will have 
-more precision. f64 can be really slow on non-64 bit architectures!
+Note that for Integers i32 is default, but for floats f64 is default because it will have more precision. f64 can be really slow on non-64 bit architectures!
 
 Min/Max values of integer types:
 
@@ -34,14 +33,11 @@ fn main() {
 }
 ```
 
-## usize and isize
+### `usize` and `isize`
 
-These types have the same number of bits as the platforms pointer type. usize can represent
-every memory address in the process. The maximum isize
-value is the upper bound of object and array size and this ensures that isize can be used
-to calculate differences between pointers and access every byte within a value like a struct.
+These types have the same number of bits as the platforms pointer type. usize can represent every memory address in the process. The maximum `isize` value is the upper bound of object and array size and this ensures that isize can be used to calculate differences between pointers and access every byte within a value like a struct.
 
-## Integer Literals
+### Integer Literals
 
 Decimal		- 1000000
 Hex		- 0xdeadbeef
@@ -49,25 +45,20 @@ Octal		- 0o77543211
 Binary		- 0b11110011
 Byte (u8 only)	- b'A'
 
-"Most people just use a decimal integer between 0 and 255. The terms u8 and byte 
-are used interchangeably in Rust. You will hear byte all the time instead of u8"
+"Most people just use a decimal integer between 0 and 255. The terms u8 and byte are used interchangeably in Rust. You will hear byte all the time instead of u8"
 
-The representations that take more than one digit can have any number of ignored 
-underscores in them. So for convenience, we could write the above table as:
+The representations that take more than one digit can have any number of ignored underscores in them. So for convenience, we could write the above table as:
 Decimal		- 1_000_000
 Hex		- 0xdead_beef
 Octal		- 0o7754_3211
 Binary		- 0b1111_0011
 
-# CHARACTERS:
+## Characters
 
-A char is always 4 bytes (32 bits), and that makes an array of characters effectively 
-an UTF-32 string. Character literals are specified using single quotes:
+A char is always 4 bytes (32 bits), and that makes an array of characters effectively an UTF-32 string. Character literals are specified using single quotes:
 
 ```rust
 let my_letter = 'a';
 ```
 
-The Char type is pretty much useless. Strings are UTF-8 and characters are not, so they 
-do not use chars internally. Source files are also UTF-8, so chances are when you want to
-deal with a single character it's going to be a UTF-8 string not a character literal.
+The Char type is pretty much useless. Strings are UTF-8 and characters are not, so they do not use chars internally. Source files are also UTF-8, so chances are when you want to deal with a single character it's going to be a UTF-8 string not a character literal.
