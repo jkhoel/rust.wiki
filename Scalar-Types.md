@@ -40,20 +40,24 @@ These types have the same number of bits as the platforms pointer type. usize ca
 
 ### Integer Literals
 
+```
 Decimal		- 1000000
 Hex		- 0xdeadbeef
 Octal		- 0o77543211
 Binary		- 0b11110011
 Byte (u8 only)	- b'A'
+```
 
 "Most people just use a decimal integer between 0 and 255. The terms u8 and byte are used interchangeably in Rust. You will hear byte all the time instead of u8"
 
 The representations that take more than one digit can have any number of ignored underscores in them. So for convenience, we could write the above table as:
+
+```
 Decimal		- 1_000_000
 Hex		- 0xdead_beef
 Octal		- 0o7754_3211
 Binary		- 0b1111_0011
-
+```
 ## Characters
 
 A char is always 4 bytes (32 bits), and that makes an array of characters effectively an UTF-32 string. Character literals are specified using single quotes:
