@@ -4,18 +4,19 @@ Note that for Integers i32 is default, but for floats f64 is default because it 
 
 Min/Max values of integer types:
 
+```
 i8 = -256/256
 i16 = -32768/32768
 i32 = -2147483647/2147483647
 i64 = -9223372036854775807/9223372036854775807
 i128 = -170141183460469231731687303715884105727
-
+```
 the unsigned equivalents like u8, u16 etc. will be only the positive portion:
-
+```
 u8 = 0/256
 u16 = 0/32768
 ..etc.
-
+```
 This means that unsigned values can be held using less memory, as they fit 
 
 
