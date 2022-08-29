@@ -1,6 +1,8 @@
-> Compound types gather multiple values of other types into one type
+**Compound types gather multiple values of other types into one type**
 
-## Tuple - Store multiple values of ANY type
+## Tuple
+
+> Store multiple values of ANY type
 
 ```rust
 let info: (u8, f64, i32) = (1, 3.3, 999);
@@ -22,7 +24,9 @@ The last method being very reminiscent of deconstruction in ES6. Note that the v
 
 > Please be aware that tuples currently have a maximum arity of 12 above which you can technically still use the tuple, but only with limited functionality. Arity means how many items are in the tuple, so the above tuple has an arity of 3
 
-## Arrays - Stores multiple values of the SAME type
+## Arrays
+
+> Stores multiple values of the SAME type
 
 ```rust
 let buf = [1, 2, 3];  // Array of length 3, with the values passed
