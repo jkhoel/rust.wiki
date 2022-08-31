@@ -1,3 +1,1 @@
-Welcome to my Rust wiki!
-
-Have a look around
+My notes on Rust
