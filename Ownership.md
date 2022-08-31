@@ -126,7 +126,8 @@ do_stuff(&x);
 do_stuff(&mut x);
 ```
 
-This also applies to types. We can also go the other way:
+We can also go the other way:
+
 ```rust
 fn do_stuff(x: &mut i32) {
     *x // x is a mutable reference to a value, so dereferencing it will reference a mutable i32
@@ -138,4 +139,15 @@ fn do_stuff(x: &i32) {
     *x // x is a immutable reference to a value, so dereferencing it will reference an immutable i32
 };
 
+```
+
+This all also applies to types, so we could do this for example:
+
+```rust
+    // The function "add" that takes *references* to two integer arguments, dereferences them and adds them together, and returns the result.
+    println!("1 + 2 = {}, even via references", add(&1, &2));
+
+    fn add(a: &i32, b: &i32) -> i32 {
+        *a + *b
+    }
 ```
