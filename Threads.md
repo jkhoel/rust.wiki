@@ -30,4 +30,4 @@ for something like disk or network I/O, then `async/await` is a better and more 
 
 ## Channels
 
-See example using channels [in the examples folder](../excercises/ultimate-rust-crash-course/h_closures_threads/src/main.rs)
+See example using channels [in the examples folder](../blob/main/excercises/ultimate-rust-crash-course/h_closures_threads/src/main.rs)
