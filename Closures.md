@@ -1,10 +1,3 @@
----
-title: "Closures"
-output:
-  pdf_docuent:
-    path: ./Closures.pdf
----
-
 A `closure` is an anonymous function that can borrow or capture some data from the scope it is nested in. The syntax is
 a parameter list between two pipes, without type annotations, followed by a block. This creates an anonymous function called a closure that you can call later.
 
