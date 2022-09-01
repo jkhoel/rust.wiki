@@ -27,3 +27,7 @@ fn main() {
 Threading is great when you need to use CPU and memory concurrently, because they can run in
 paralell on multiple cores. However, if we just want to continue doing some work while waiting
 for something like disk or network I/O, then `async/await` is a better and more efficient approach.
+
+## Channels
+
+See example using channels [in the examples folder](../excercises/ultimate-rust-crash-course/h_closures_threads/src/main.rs)
