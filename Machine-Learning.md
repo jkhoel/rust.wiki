@@ -1,4 +1,4 @@
-# Machine Learning: Linear Regression
+## Linear Regression
 
 _Example project based on Stefano Bosisio's [Medium article about Machine Learning and Rust](https://levelup.gitconnected.com/machine-learning-and-rust-part-2-linear-regression-d3b820ed28f9)._
 
@@ -8,7 +8,7 @@ Fitting, in the case of Linear Regression at least - generally means seeking to 
 
 This is illustrated below with a 2-dimensional data-set, but we could easily visualize this line passing through points in a 3-dimensional (or more) chart as well:
 
-![Scatter-plot with trend line](../assets/lr-scatter-plot-with-fitting-line.png)
+![Scatter-plot with trend line](./assets/lr-scatter-plot-with-fitting-line.png)
 
 The red arrows in the illustration above highlights an important factor impacting GLMs; The variance in the data-set is important as this impacts how well our model would fit - in other words our accuracy; With what certainty will some set of observations `x` end up with some correctly predicted value `y`.
 
@@ -20,7 +20,7 @@ The variance will always be present in real-life applications, and will be some 
 
 > From the above, we can see that we will always need to make some decision on what data we want to feed the regression algorithm and what accuracy we will require the outcome to have. This is true for Machine Learning in general
 
-## Further Reading
+Further Reading:
 
 - [Generalized Linear Models Part 1](https://medium.com/analytics-vidhya/generalized-linear-model-part-1-107ec2fa2ec6)
 - [Generalized Linear Models Part 2](https://medium.com/analytics-vidhya/generalised-linear-model-part-2-710c1d96a059)
