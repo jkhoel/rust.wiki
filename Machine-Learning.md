@@ -20,6 +20,12 @@ The variance will always be present in real-life applications, and will be some 
 
 > From the above, we can see that we will always need to make some decision on what data we want to feed the regression algorithm and what accuracy we will require the outcome to have. This is true for Machine Learning in general
 
+We can say that given a number of observations (or _covariates_) `x`, from lets say measurements from a sensor, a GLM can find a subset of these in order to construct the best fitted values as:
+
+$$ μ = \sum_{\substack{j}} X_jβ_j$$
+
+Here, `μ` is the outcome vector, while `xⱼ` would be the observations vector. `βⱼ` is a vector of weights for each `xⱼ`. We could say that the vector `μ` gives the best values to fit the observations `xⱼ` given some unknown parameters `βⱼ`.
+
 Further Reading:
 
 - [Generalized Linear Models Part 1](https://medium.com/analytics-vidhya/generalized-linear-model-part-1-107ec2fa2ec6)
